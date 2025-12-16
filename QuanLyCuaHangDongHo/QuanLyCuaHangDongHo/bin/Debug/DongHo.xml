@@ -1,0 +1,39 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="DongHo" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="DongHo">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MaDongHo" type="xs:string" minOccurs="0" />
+                <xs:element name="TenDongHo" type="xs:string" minOccurs="0" />
+                <xs:element name="DonViTinh" type="xs:string" minOccurs="0" />
+                <xs:element name="DonGia" type="xs:decimal" minOccurs="0" />
+                <xs:element name="SoLuong" type="xs:int" minOccurs="0" />
+                <xs:element name="MaNCC" type="xs:string" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <DongHo>
+    <MaDongHo>DH01</MaDongHo>
+    <TenDongHo>Casio G-Shock</TenDongHo>
+    <DonViTinh>Cái</DonViTinh>
+    <DonGia>3500000</DonGia>
+    <SoLuong>20</SoLuong>
+    <MaNCC>NCC01</MaNCC>
+  </DongHo>
+  <DongHo>
+    <MaDongHo>DH02</MaDongHo>
+    <TenDongHo>Rolex Submariner</TenDongHo>
+    <DonViTinh>Cái</DonViTinh>
+    <DonGia>350000000</DonGia>
+    <SoLuong>5</SoLuong>
+    <MaNCC>NCC02</MaNCC>
+  </DongHo>
+</NewDataSet>

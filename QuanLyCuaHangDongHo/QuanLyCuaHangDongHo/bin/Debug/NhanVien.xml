@@ -1,0 +1,42 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="NhanVien" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="NhanVien">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MaNhanVien" type="xs:string" minOccurs="0" />
+                <xs:element name="TenNhanVien" type="xs:string" minOccurs="0" />
+                <xs:element name="NgaySinh" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="DiaChi" type="xs:string" minOccurs="0" />
+                <xs:element name="SDT" type="xs:string" minOccurs="0" />
+                <xs:element name="Email" type="xs:string" minOccurs="0" />
+                <xs:element name="NgayVaoLam" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <NhanVien>
+    <MaNhanVien>NV01</MaNhanVien>
+    <TenNhanVien>Nguyễn Quản Lý</TenNhanVien>
+    <NgaySinh>1990-01-01T00:00:00+07:00</NgaySinh>
+    <DiaChi>Hà Nội</DiaChi>
+    <SDT>0909111222</SDT>
+    <Email>quanly@shop.com</Email>
+    <NgayVaoLam>2020-01-01T00:00:00+07:00</NgayVaoLam>
+  </NhanVien>
+  <NhanVien>
+    <MaNhanVien>NV02</MaNhanVien>
+    <TenNhanVien>Trần Thu Ngân</TenNhanVien>
+    <NgaySinh>1995-05-05T00:00:00+07:00</NgaySinh>
+    <DiaChi>Hải Phòng</DiaChi>
+    <SDT>0909333444</SDT>
+    <Email>ngan@shop.com</Email>
+    <NgayVaoLam>2023-06-15T00:00:00+07:00</NgayVaoLam>
+  </NhanVien>
+</NewDataSet>

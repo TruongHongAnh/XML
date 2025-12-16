@@ -1,0 +1,47 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <xs:schema id="NewDataSet" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="NewDataSet" msdata:IsDataSet="true" msdata:MainDataTable="HoaDon" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="HoaDon">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="SoHoaDon" type="xs:int" minOccurs="0" />
+                <xs:element name="MaNhanVien" type="xs:string" minOccurs="0" />
+                <xs:element name="NgayLap" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="TongTien" type="xs:decimal" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <HoaDon>
+    <SoHoaDon>1</SoHoaDon>
+    <MaNhanVien>NV02</MaNhanVien>
+    <NgayLap>2025-11-18T10:00:00+07:00</NgayLap>
+    <TongTien>3500000</TongTien>
+  </HoaDon>
+  <HoaDon>
+    <MaNhanVien>NV01</MaNhanVien>
+    <NgayLap>2025-12-16 21:51:58</NgayLap>
+    <TongTien>38500000</TongTien>
+  </HoaDon>
+  <HoaDon>
+    <MaNhanVien>NV01</MaNhanVien>
+    <NgayLap>2025-12-16 21:52:14</NgayLap>
+    <TongTien>3850000000</TongTien>
+  </HoaDon>
+  <HoaDon>
+    <MaNhanVien>NV01</MaNhanVien>
+    <NgayLap>2025-12-16 21:52:33</NgayLap>
+    <TongTien>388500000</TongTien>
+  </HoaDon>
+  <HoaDon>
+    <MaNhanVien>NV01</MaNhanVien>
+    <NgayLap>2025-12-16 21:52:40</NgayLap>
+    <TongTien>388500000</TongTien>
+  </HoaDon>
+</NewDataSet>

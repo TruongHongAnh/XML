@@ -1,0 +1,14 @@
+D:\Tai_lieu_Truong\Nam3_Ky1\Công nghệ XML\Báo cáo CK\QuanLyCuaHangDongHo\QuanLyCuaHangDongHo\obj\Debug\QuanLyCuaHangDongHo.csproj.AssemblyReference.cache
+D:\Tai_lieu_Truong\Nam3_Ky1\Công nghệ XML\Báo cáo CK\QuanLyCuaHangDongHo\QuanLyCuaHangDongHo\obj\Debug\QuanLyCuaHangDongHo.Properties.Resources.resources
+D:\Tai_lieu_Truong\Nam3_Ky1\Công nghệ XML\Báo cáo CK\QuanLyCuaHangDongHo\QuanLyCuaHangDongHo\obj\Debug\QuanLyCuaHangDongHo.csproj.GenerateResource.cache
+D:\Tai_lieu_Truong\Nam3_Ky1\Công nghệ XML\Báo cáo CK\QuanLyCuaHangDongHo\QuanLyCuaHangDongHo\obj\Debug\QuanLyCuaHangDongHo.csproj.CoreCompileInputs.cache
+D:\Tai_lieu_Truong\Nam3_Ky1\Công nghệ XML\Báo cáo CK\QuanLyCuaHangDongHo\QuanLyCuaHangDongHo\bin\Debug\QuanLyCuaHangDongHo.exe.config
+D:\Tai_lieu_Truong\Nam3_Ky1\Công nghệ XML\Báo cáo CK\QuanLyCuaHangDongHo\QuanLyCuaHangDongHo\bin\Debug\QuanLyCuaHangDongHo.exe
+D:\Tai_lieu_Truong\Nam3_Ky1\Công nghệ XML\Báo cáo CK\QuanLyCuaHangDongHo\QuanLyCuaHangDongHo\bin\Debug\QuanLyCuaHangDongHo.pdb
+D:\Tai_lieu_Truong\Nam3_Ky1\Công nghệ XML\Báo cáo CK\QuanLyCuaHangDongHo\QuanLyCuaHangDongHo\obj\Debug\QuanLyCuaHangDongHo.exe
+D:\Tai_lieu_Truong\Nam3_Ky1\Công nghệ XML\Báo cáo CK\QuanLyCuaHangDongHo\QuanLyCuaHangDongHo\obj\Debug\QuanLyCuaHangDongHo.pdb
+D:\Tai_lieu_Truong\Nam3_Ky1\Công nghệ XML\Báo cáo CK\QuanLyCuaHangDongHo\QuanLyCuaHangDongHo\bin\Debug\DongHo.xslt
+D:\Tai_lieu_Truong\Nam3_Ky1\Công nghệ XML\Báo cáo CK\QuanLyCuaHangDongHo\QuanLyCuaHangDongHo\bin\Debug\HoaDon.xslt
+D:\Tai_lieu_Truong\Nam3_Ky1\Công nghệ XML\Báo cáo CK\QuanLyCuaHangDongHo\QuanLyCuaHangDongHo\bin\Debug\NhaCungCap.xslt
+D:\Tai_lieu_Truong\Nam3_Ky1\Công nghệ XML\Báo cáo CK\QuanLyCuaHangDongHo\QuanLyCuaHangDongHo\bin\Debug\NhanVien.xslt
+D:\Tai_lieu_Truong\Nam3_Ky1\Công nghệ XML\Báo cáo CK\QuanLyCuaHangDongHo\QuanLyCuaHangDongHo\obj\Debug\QuanLyCuaHangDongHo.GUI.frmDangNhap.resources
